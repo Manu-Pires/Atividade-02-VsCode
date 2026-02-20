@@ -1,5 +1,3 @@
 Emanuella Pires Ribeiro
 16 anos 
 20/02/2026
-#instalar o github desktop no computador e depois logar a conta la;
-#no vs code entar em accounts e ir na segunda opção e depois autorizar.
